@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.supremacia.gbz",
+      "sha256_cert_fingerprints": [
+        "D6:0A:CB:27:3E:98:8D:D1:31:3A:CA:34:AB:51:B9:3C:E0:95:E0:FF:E0:4B:13:97:9E:D7:57:BD:A4:FC:39:F5"
+      ]
+    }
+  }
+]
