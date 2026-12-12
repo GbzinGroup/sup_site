@@ -1,9 +1,0 @@
-{
-  "apkFile": "supremacia-v6.5.7.apk",
-  "apkUrl": "https://gbzingroup.github.io/supremacia/supremacia.apk",
-  "latestVersion": "6.5.7",
-  "latestVersionCode": 51,
-  "minVersionCode": 0,
-  "publishedAt": "2026-12-11",
-  "releaseNotes": "V6.5.7 — Nova barra de menu em pilula flutuante: aba ativa destacada com rotulo, barra encolhe ao rolar (no chat nao encolhe), Mais abre como folha a partir da barra, icone anima ao trocar, segurar uma aba abre atalhos reais, titulo compacta ao rolar e deslizar da borda esquerda volta de formulario/detalhe. Sem mudanca de regras/backend; inclui tudo da v6.5.6 e anteriores (regras v6.5.6 continuam valendo para o aviso de atualizacao do Admin)."
-}
