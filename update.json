@@ -1,0 +1,9 @@
+{
+  "apkFile": "supremacia-v6.5.18.apk",
+  "apkUrl": "https://gbzingroup.github.io/supremacia/supremacia.apk",
+  "latestVersion": "6.5.18",
+  "latestVersionCode": 62,
+  "minVersionCode": 0,
+  "publishedAt": "2026-12-12",
+  "releaseNotes": "V6.5.18 — Quadro tatico da line: os seis mapas do Free Fire (Bermuda, Purgatorio, Kalahari, Alpine, Nova Terra e Solara) dentro do app, offline. No card da sua line, o botao Quadro tatico abre o mapa em tela cheia: o capitao desenha a rotacao e todo mundo da line que abrir o quadro ve ao vivo, com presenca de quem esta no quadro. Caneta em 5 cores e 3 espessuras, marcador numerado, borracha, desfazer e limpar as minhas — cada um so apaga as proprias marcacoes. Zoom com pinca e modo Mover. As marcacoes ficam salvas por mapa ate serem apagadas. Para sincronizar, a lideranca precisa republicar as regras do banco em tempo real (database.rules.json novo). Inclui busca global e Guerra ao vivo da v6.5.17, chat com painel de emojis da v6.5.16, dashboard da v6.5.15, movimento da v6.5.14, chat da v6.5.13 e mascara do telefone corrigida."
+}
